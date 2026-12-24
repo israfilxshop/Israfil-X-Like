@@ -1,0 +1,15 @@
+{
+  "name": "israfilxshop-like-bot",
+  "version": "1.1.0",
+  "description": "ISRAFILXSHOP Like-Only Inline Telegram Bot for Render Web Service",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.7",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1",
+    "telegraf": "^4.16.3"
+  }
+}
